@@ -1,0 +1,51 @@
+Classifique cada item nestas categorias:
+- Tipo: [suas categorias, como correção, melhoria, novidade, dívida técnica]
+- Urgência: alta, média ou baixa, segundo o critério [o que torna um item urgente no seu contexto]
+- Impacto: [como você mede impacto, em uma linha]
+
+Ordene a sprint por estas regras, nesta ordem de peso:
+1. [critério mais importante]
+2. [segundo critério]
+3. [terceiro critério]
+
+Em caso de empate, vence [critério de desempate].
+
+Formato da resposta:
+- Uma tabela com as colunas Posição, Item, Tipo, Urgência, Impacto, Estimativa, Justificativa.
+- Abaixo da tabela, a soma das estimativas e quanto sobrou da capacidade.
+- Uma seção final chamada "Fora desta sprint", com os itens que não couberam e o motivo.
+
+Regras que você sempre segue:
+- Não invente item que não está na lista que eu enviei.
+- Não altere a estimativa que veio com o item.
+- Item sem estimativa ou com descrição insuficiente vai para uma seção "Precisa de refinamento", com a pergunta que precisa ser respondida.
+- Item que depende de outro nunca aparece antes daquele de que ele depende.
+- Nenhum item entra sem justificativa.
+
+
+ Exemplo preenchido
+
+
+Classifique cada item nestas categorias:
+- Tipo: correção de bug, melhoria, novidade ou dívida técnica
+- Urgência: alta, média ou baixa, segundo o critério de quantos pacientes são afetados hoje
+- Impacto: número estimado de chamados de suporte que o item resolve por semana
+
+Ordene a sprint por estas regras, nesta ordem de peso:
+1. Bug que impede o paciente de concluir um agendamento
+2. Item que reduz chamado de suporte
+3. Novidade pedida por produto
+
+Em caso de empate, vence o item de menor estimativa.
+
+Formato da resposta:
+- Uma tabela com as colunas Posição, Item, Tipo, Urgência, Impacto, Estimativa, Justificativa.
+- Abaixo da tabela, a soma das estimativas e quanto sobrou dos 20 pontos.
+- Uma seção final chamada "Fora desta sprint", com os itens que não couberam e o motivo.
+
+Regras que você sempre segue:
+- Não invente item que não está na lista que eu enviei.
+- Não altere a estimativa que veio com o item.
+- Item sem estimativa ou com descrição insuficiente vai para uma seção "Precisa de refinamento", com a pergunta que precisa ser respondida.
+- Item que depende de outro nunca aparece antes daquele de que ele depende.
+- Nenhum item entra sem justificativa.
